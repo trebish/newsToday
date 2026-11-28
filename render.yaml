@@ -7,6 +7,8 @@ services:
     buildCommand: npm install
     startCommand: npm start
     envVars:
+      - key: NODE_VERSION
+        value: 26.13.1
       - key: NEWSAPI_KEY
         sync: false
       - key: FRONTEND_ORIGIN

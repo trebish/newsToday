@@ -4,6 +4,9 @@
   "private": true,
   "description": "API for the most popular news story of the day",
   "main": "src/index.js",
+  "engines": {
+    "node": ">=26.13.1"
+  },
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "node src/index.js"

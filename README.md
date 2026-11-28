@@ -2,12 +2,19 @@
 
 A small web app that shows the most popular news story of the day.
 
+## Prerequisites
+
+- Node.js `26.13.1` (pinned in `.nvmrc` and `.node-version`)
+- npm
+
 ## Structure
 
 - `backend/` – Express API that fetches and ranks news, with caching and rate limiting.
 - `frontend/` – React + Vite UI that displays the top story.
 
 ## Local development
+
+If you use nvm, run `nvm use` from the repository root before installing dependencies.
 
 ### 1. Backend
 
