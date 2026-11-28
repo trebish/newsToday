@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: newstoday-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NEWSAPI_KEY
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: CACHE_TTL_SECONDS
+        value: 600

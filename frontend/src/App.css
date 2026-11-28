@@ -1,0 +1,138 @@
+.app {
+  width: min(900px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0 2rem;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #0f766e;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.refresh-button {
+  border: 0;
+  border-radius: 999px;
+  background: #0f766e;
+  color: white;
+  cursor: pointer;
+  padding: 0.65rem 1.25rem;
+  transition: background 0.2s ease;
+}
+
+.refresh-button:hover:not(:disabled) {
+  background: #115e59;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.news-card {
+  overflow: hidden;
+  border: 1px solid #d9e2ec;
+  border-radius: 1.25rem;
+  background: white;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+}
+
+.news-image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  background: #e2e8f0;
+}
+
+.news-content {
+  padding: 1.5rem;
+}
+
+.news-source {
+  margin: 0 0 0.75rem;
+  color: #627d98;
+  font-size: 0.9rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.2;
+}
+
+.news-description {
+  margin: 0 0 1.25rem;
+  color: #334e68;
+  font-size: 1.05rem;
+}
+
+.news-link {
+  display: inline-block;
+  color: #0f766e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.news-link:hover {
+  text-decoration: underline;
+}
+
+.loading,
+.error,
+.empty-state {
+  border-radius: 1rem;
+  background: white;
+  padding: 2rem;
+  text-align: center;
+  color: #334e68;
+}
+
+.error {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #cbd5e1;
+  border-top-color: #0f766e;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.app-footer {
+  margin-top: 2rem;
+  color: #829ab1;
+  font-size: 0.85rem;
+  text-align: center;
+}
