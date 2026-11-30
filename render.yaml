@@ -9,9 +9,21 @@ services:
     envVars:
       - key: NODE_VERSION
         value: 26.13.1
-      - key: NEWSAPI_KEY
-        sync: false
+      - key: NEWS_TIMEZONE
+        value: Europe/Stockholm
+      - key: NEWS_PROVIDER
+        value: hybrid
+      - key: GDELT_MIN_INTERVAL_MS
+        value: 6000
+      - key: GDELT_TIMEOUT_MS
+        value: 12000
+      - key: HN_MIN_POINTS
+        value: 50
+      - key: RATE_LIMIT_MAX
+        value: 60
       - key: FRONTEND_ORIGIN
+        sync: false
+      - key: REDIS_URL
         sync: false
       - key: CACHE_TTL_SECONDS
         value: 600

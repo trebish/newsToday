@@ -1,0 +1,13 @@
+newsToday
+Copyright 2026 the newsToday contributors
+
+This product includes data from the GDELT Project (https://www.gdeltproject.org/).
+GDELT requires that any use or redistribution of its data include a citation to
+the GDELT Project and a link to https://www.gdeltproject.org/.
+
+This product also links to stories surfaced by the Hacker News API
+(https://hn.algolia.com/). Hacker News is a project of Y Combinator.
+
+This product is not affiliated with, endorsed by, or sponsored by the GDELT
+Project, Y Combinator, Hacker News, or any news publisher whose work is linked
+to from this application.

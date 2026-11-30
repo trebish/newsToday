@@ -34,6 +34,24 @@ h1 {
   transition: background 0.2s ease;
 }
 
+.app-meta {
+  margin: 0 0 1rem;
+  color: #627d98;
+  font-size: 0.9rem;
+}
+
+.degraded-notice {
+  margin: 0 auto 1.5rem;
+  max-width: 640px;
+  border: 1px solid #fde68a;
+  border-radius: 0.75rem;
+  background: #fffbeb;
+  color: #92400e;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
 .refresh-button:hover:not(:disabled) {
   background: #115e59;
 }
@@ -51,14 +69,6 @@ h1 {
   box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
 }
 
-.news-image {
-  display: block;
-  width: 100%;
-  max-height: 420px;
-  object-fit: cover;
-  background: #e2e8f0;
-}
-
 .news-content {
   padding: 1.5rem;
 }
@@ -67,6 +77,13 @@ h1 {
   margin: 0 0 0.75rem;
   color: #627d98;
   font-size: 0.9rem;
+}
+
+.news-reason {
+  margin: 0 0 0.75rem;
+  color: #0f766e;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
 h2 {
@@ -135,4 +152,136 @@ h2 {
   color: #829ab1;
   font-size: 0.85rem;
   text-align: center;
+}
+
+.app-footer p {
+  margin: 0 0 0.4rem;
+}
+
+.app-attribution a {
+  color: #0f766e;
+}
+
+.legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.legal-nav button {
+  border: 0;
+  background: none;
+  color: #627d98;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-nav button:hover {
+  color: #0f766e;
+}
+
+.legal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  overflow-y: auto;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.legal-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(680px, 100%);
+  max-height: min(85vh, 720px);
+  overflow: hidden;
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.3);
+}
+
+.legal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 1rem 1.25rem;
+}
+
+.legal-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.legal-close {
+  border: 0;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334e68;
+  cursor: pointer;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.legal-close:hover {
+  background: #e2e8f0;
+}
+
+.legal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.5rem 1.25rem 0;
+}
+
+.legal-tabs button {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #627d98;
+  cursor: pointer;
+  padding: 0.5rem 0.5rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.legal-tabs button.is-active {
+  border-bottom-color: #0f766e;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.legal-body {
+  overflow-y: auto;
+  padding: 1.25rem;
+  color: #334e68;
+  font-size: 0.95rem;
+}
+
+.legal-body p {
+  margin: 0 0 0.9rem;
+}
+
+.legal-body p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-body a {
+  color: #0f766e;
+}
+
+:where(button, a):focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: 2px;
 }

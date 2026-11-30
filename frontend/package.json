@@ -2,6 +2,12 @@
   "name": "newstoday-frontend",
   "private": true,
   "version": "1.0.0",
+  "license": "Apache-2.0",
+  "author": "the newsToday contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/newsToday.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=26.13.1"
