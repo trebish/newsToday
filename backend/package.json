@@ -27,7 +27,7 @@
     "fast-xml-parser": "^5.12.1",
     "helmet": "^8.1.0",
     "node-cache": "^5.1.2",
-    "rate-limit-redis": "^4.2.0",
+    "rate-limit-redis": "^6.0.2",
     "redis": "^4.7.0"
   },
   "devDependencies": {
